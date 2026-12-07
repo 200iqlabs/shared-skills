@@ -52,6 +52,15 @@
   and the working mode's routing is unchanged.
 
 ### Changed
+- **`find-skills` leaves searching to `sa-find-ingredient` when the session has it** — both skills
+  answered "find a skill for X", so in a repository that also ships `sa-find-ingredient` (an
+  agentic-system skill that searches a registry of ready-made agent components, skills.sh
+  included) an agent could take either. The description now says to search there first and to use
+  `find-skills` to audit and install the skill it picks, or when it finds nothing; a new Step 0 at
+  the start of the workflow does the same, and a request that already names one skill goes
+  straight to the quality gate and the audit. Without `sa-find-ingredient` in the session the skill
+  works as before. Trigger accuracy of the new description: 20/20 in a session without
+  `sa-find-ingredient`, 10/10 with it (`skills/find-skills/evals/README.md`).
 - **`review-fix` judges findings against the pull request's description when there is no OpenSpec
   change** — step 2.2 now reads the description (`body`), and step 4 uses it, and first its section
   that specifies the work when it has one, as the intent a finding is judged against: a finding the

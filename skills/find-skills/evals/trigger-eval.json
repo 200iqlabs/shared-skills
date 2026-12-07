@@ -1,0 +1,23 @@
+[
+  { "query": "find a skill for writing playwright e2e tests", "should_trigger": true },
+  { "query": "czy jest jakiś skill do generowania changelogów z historii commitów?", "should_trigger": true },
+  { "query": "is there a skill that helps with kubernetes manifests? if so install it for me", "should_trigger": true },
+  { "query": "zainstaluj mi vercel-labs/agent-skills@react-best-practices", "should_trigger": true },
+  { "query": "sprawdź, czy skill example-org/skills@auto-deploy-helper jest bezpieczny, zanim go zainstaluję", "should_trigger": true },
+  { "query": "szukam gotowego skilla do code review kodu w pythonie, najlepiej coś popularnego z skills.sh", "should_trigger": true },
+  { "query": "I keep writing API docs by hand — is there an agent skill for that I could add?", "should_trigger": true },
+  { "query": "znajdz skill do pracy z tailwindem", "should_trigger": true },
+  { "query": "audit this skill before I install it: https://skills.sh/example-org/agent-tools/pdf-merger", "should_trigger": true },
+  { "query": "rejestr składników nic nie znalazł do terraforma — poszukaj skilla w otwartym katalogu skills.sh", "should_trigger": true },
+
+  { "query": "napisz mi testy e2e w playwright dla formularza logowania", "should_trigger": false },
+  { "query": "create a new skill for our team that formats commit messages", "should_trigger": false },
+  { "query": "popraw opis w tym SKILL.md, żeby skill lepiej się wyzwalał", "should_trigger": false },
+  { "query": "find a good npm package for date formatting in typescript", "should_trigger": false },
+  { "query": "jak skonfigurować hook w Claude Code, który formatuje kod po każdej edycji?", "should_trigger": false },
+  { "query": "audit our package.json dependencies for known vulnerabilities", "should_trigger": false },
+  { "query": "zrób mi prezentację na jutrzejsze spotkanie z inwestorem", "should_trigger": false },
+  { "query": "search github for a react date picker component with good accessibility", "should_trigger": false },
+  { "query": "napisz post na LinkedIn o tym, jak używamy agentów AI w firmie", "should_trigger": false },
+  { "query": "pip install pandas nie działa w moim venv, pomóż", "should_trigger": false }
+]

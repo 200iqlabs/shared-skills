@@ -1,6 +1,6 @@
 ---
 name: find-skills
-description: "Discover and install agent skills from the open skills ecosystem, with a security audit before installation. Use for \"find a skill for X\", \"is there a skill that...\", „znajdz skill”, „czy jest skill”, or when the user wishes for help with a domain."
+description: "Find, audit and install skills from the open skills.sh catalog: \"find a skill for X\", „znajdz skill”, „czy jest skill”. If the session has sa-find-ingredient, search there first; use this to audit and install its pick or when it finds nothing."
 license: Apache-2.0
 ---
 
@@ -35,6 +35,29 @@ patterns.
 Browse: https://skills.sh/
 
 ## Workflow
+
+### Step 0 — Registry first, when the session has `sa-find-ingredient`
+
+Some repositories ship the skill `sa-find-ingredient`, which searches a registry
+of ready-made agent-system components (skills, agents, hooks, plugins, whole
+systems) that also indexes skills.sh. If it is in this session's skill list,
+searching starts there, not here:
+
+- **A request to find something** ("find a skill for X", „czy jest skill…”) —
+  invoke `sa-find-ingredient` with the need and let it run its own steps. Do not
+  also search here.
+- **Come back here** when (a) it settles on a skill from the open catalog that
+  the user wants to install — go straight to Step 4 with that candidate; or
+  (b) the registry has nothing that fits, or could not be searched — continue
+  with Step 1.
+- **A request that already names one skill** to audit or install
+  (`owner/repo@skill`, a skills.sh link) needs no search — go to Step 4.
+
+This skill installs skills only. An agent, hook, plugin or system the registry
+found is not installed with `npx skills`.
+
+Without `sa-find-ingredient` in the session, skip this step: the workflow below
+runs as it always did.
 
 ### Step 1 — Understand the need
 
