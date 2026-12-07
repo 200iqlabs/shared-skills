@@ -1,0 +1,13 @@
+[
+  { "query": "sa-find-ingredient wskazał anthropics/skills@frontend-design — zrób audyt bezpieczeństwa i zainstaluj", "should_trigger": true },
+  { "query": "the registry search came back empty for terraform; look in the open skills.sh catalog instead", "should_trigger": true },
+  { "query": "zainstaluj mi vercel-labs/agent-skills@react-best-practices", "should_trigger": true },
+  { "query": "is example-org/skills@auto-deploy-helper safe to install? audit it first", "should_trigger": true },
+  { "query": "w rejestrze składników nic nie ma do generowania changelogów — poszukaj na skills.sh", "should_trigger": true },
+
+  { "query": "find a skill for writing playwright e2e tests", "should_trigger": false },
+  { "query": "czy jest jakiś gotowy skill do generowania changelogów z historii commitów?", "should_trigger": false },
+  { "query": "znajdz skill do pracy z tailwindem", "should_trigger": false },
+  { "query": "is there a skill or agent that reviews pull requests? I'd rather not build one", "should_trigger": false },
+  { "query": "szukam gotowego hooka do Claude Code, który formatuje kod po edycji", "should_trigger": false }
+]
